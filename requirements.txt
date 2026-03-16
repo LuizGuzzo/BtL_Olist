@@ -1,0 +1,28 @@
+# Olist E-commerce AI Analyst
+# Python 3.10+
+
+# CrewAI Framework
+crewai>=0.80.0
+crewai-tools>=0.14.0
+
+# LLM - Ollama (Local) 
+langchain-ollama>=0.2.0
+
+# Vector Store - ChromaDB
+langchain-chroma>=0.1.0
+chromadb>=0.5.0
+
+# LangChain utilities (used by CrewAI internally)
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Utilities
+pydantic>=2.0.0
+tqdm>=4.65.0
+
+# Optional: For development
+python-dotenv>=1.0.0
